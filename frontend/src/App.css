@@ -1,34 +1,39 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.data-entry-input {
+  height: 4rem;
+  font-size: 1.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  text-align: center;
+  border-bottom: 2px solid #e2e8f0;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  transition: border-color 200ms;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.data-entry-input:focus {
+  border-color: #f97316;
+  outline: none;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.mobile-nav-active {
+  color: #f97316;
 }
 
-.App-link {
-    color: #61dafb;
+.card-hover {
+  transition: transform 200ms, box-shadow 200ms;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.btn-shadow {
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+  transition: all 200ms;
+}
+
+.btn-shadow:active {
+  box-shadow: none;
+  transform: translate(2px, 2px);
 }
