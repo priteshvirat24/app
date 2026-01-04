@@ -1,0 +1,158 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Chivo, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "data": "JetBrains Mono, monospace"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;700;900&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-black tracking-tight uppercase",
+      "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+      "h3": "text-xl md:text-2xl font-bold tracking-normal",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm font-medium tracking-wide uppercase text-muted-foreground",
+      "data_value": "font-mono text-lg font-medium tracking-tight"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#F97316",
+        "foreground": "#FFFFFF",
+        "description": "Vibrant Orange - High energy, visibility, coaching whistle vibe."
+      },
+      "secondary": {
+        "DEFAULT": "#0F172A",
+        "foreground": "#FFFFFF",
+        "description": "Deep Slate - Contrast, authority, technical."
+      },
+      "background": {
+        "light": "#F8FAFC",
+        "dark": "#020617"
+      },
+      "accent": {
+        "success": "#84CC16",
+        "warning": "#EAB308",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      },
+      "surface": {
+        "card": "bg-white dark:bg-slate-900",
+        "border": "border-slate-200 dark:border-slate-800"
+      }
+    },
+    "usage_rules": [
+      "NEVER use gradients for backgrounds. Use solid colors or subtle noise textures.",
+      "Primary color is ONLY for main Call-to-Actions (Submit, Save, Add).",
+      "Use 'Jet Black' (#020617) for text in light mode, never pure black.",
+      "Alerts (Missing Data) must use high-contrast 'Signal Yellow' or 'Red' borders."
+    ]
+  },
+  "visual_enhancers": {
+    "radius": "rounded-sm",
+    "shadows": {
+      "card": "shadow-[0_1px_2px_0_rgba(0,0,0,0.05)]",
+      "floating": "shadow-[0_8px_30px_rgb(0,0,0,0.12)]",
+      "button": "shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[2px] active:translate-y-[2px]"
+    },
+    "borders": "border border-slate-200 dark:border-slate-800",
+    "textures": "bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-12 px-6 font-bold uppercase tracking-wider rounded-sm shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-[2px] active:translate-y-[2px] transition-all",
+      "secondary": "bg-white text-slate-900 border-2 border-slate-200 hover:border-slate-900 h-12 px-6 font-bold uppercase tracking-wider rounded-sm transition-colors",
+      "ghost": "hover:bg-slate-100 text-slate-600 hover:text-slate-900 font-medium"
+    },
+    "inputs": {
+      "default": "h-14 bg-white border-2 border-slate-200 focus:border-primary focus:ring-0 rounded-sm text-lg px-4 font-medium placeholder:text-slate-400 transition-colors",
+      "data_entry": "h-16 text-2xl font-mono text-center border-b-2 border-slate-200 focus:border-primary bg-transparent rounded-none px-0"
+    },
+    "cards": {
+      "default": "bg-white border border-slate-200 p-6 rounded-sm shadow-sm relative overflow-hidden",
+      "metric": "bg-slate-50 border border-slate-200 p-4 rounded-sm flex flex-col gap-1"
+    },
+    "tables": {
+      "wrapper": "w-full overflow-hidden rounded-sm border border-slate-200",
+      "header": "bg-slate-50 border-b border-slate-200 h-10 text-xs font-bold uppercase tracking-wider text-slate-500",
+      "row": "border-b border-slate-100 hover:bg-slate-50/50 transition-colors h-12",
+      "cell": "px-4 py-2 text-sm font-medium text-slate-700"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "form": "flex flex-col gap-6 max-w-md mx-auto w-full"
+    },
+    "spacing": {
+      "section": "py-12 md:py-20",
+      "container": "px-4 md:px-8 max-w-7xl mx-auto",
+      "element": "gap-4"
+    },
+    "mobile_nav": "fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 h-16 flex items-center justify-around z-50 md:hidden"
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-out",
+    "hover_lift": "hover:-translate-y-1",
+    "page_enter": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "list_stagger": "stagger-100"
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets WCAG AA (4.5:1). Use Slate-900 for body text.",
+    "focus_states": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
+    "touch_targets": "All interactive elements must be at least 44x44px (h-12+)."
+  },
+  "media": {
+    "image_style": "Grayscale or desaturated with high contrast. No rounded corners on images.",
+    "icons": "Lucide React (Stroke width: 2px for small, 1.5px for large)"
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1660463529663-2b024c0bef93?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2FjaCUyMHVzaW5nJTIwdGFibGV0JTIwZmllbGR8ZW58MHx8fHwxNzY3NTYyODcxfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Coach analyzing data on tablet",
+      "category": "landing_hero"
+    },
+    "athletes": {
+      "url": "https://images.unsplash.com/photo-1707608423155-7604c8124d9d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxhdGhsZXRlcyUyMHRyYWluaW5nJTIwdHJhY2slMjBneW18ZW58MHx8fHwxNzY3NTYyODczfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Athletes training on track",
+      "category": "feature_section"
+    },
+    "equipment": {
+      "url": "https://images.unsplash.com/photo-1763184978560-c8b64e7ee29b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwc3BvcnRzJTIwZXF1aXBtZW50JTIwYWVzdGhldGljfGVufDB8fHx8MTc2NzU2Mjg3NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist sports equipment",
+      "category": "login_bg"
+    }
+  },
+  "instructions_to_main_agent": [
+    "MOBILE FIRST: Design the Data Entry Form for thumbs. Inputs should be huge.",
+    "SPEED: The 'Add Data' flow must be instant. No unnecessary clicks.",
+    "TABLES: On mobile, do NOT show a horizontal scroll table. Convert rows to 'Cards' stacked vertically.",
+    "NAV: Use a bottom navigation bar for mobile (Dashboard, Athletes, KPIs, Profile).",
+    "STYLE: Avoid 'SaaS Blue'. Use the defined Orange/Slate palette. It should feel like a physical tool (stopwatch, clipboard).",
+    "FONTS: Import the Google Fonts in index.css or index.html immediately.",
+    "COMPONENTS: Use Shadcn but override the 'rounded-md' to 'rounded-sm' or 'rounded-none' for a sharper, sportier look.",
+    "DATA-TESTID: Add data-testid to every button and input."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
